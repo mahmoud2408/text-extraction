@@ -1,0 +1,41 @@
+#Unigraph
+SIZE 1318 840
+FONT Times New Roman:  10
+OFONT Arial Unicode MS:B 12
+BCOLOR 16777215
+FCOLOR 0
+ACOLOR 13487565
+SCOLOR 16711680
+CCOLOR 255
+DBOXES y
+DFRAME n
+DDATE n
+DFILE n
+DDIR n
+DRIG n
+DRST n
+FITS 100
+PORIENT L
+#
+21
+"<E>" 77 270 1 2 
+"" 1231 177 0 
+"<N+subst>" 107 270 4 4 9 17 20 
+"mg+ml+\/+l+ml+dl+µG+mmol+fois+sachets+m²+kg+en+ng+g+4\/j+3\/j+-+mcg+inj+UI+cp+unités+inj+<NB>" 324 282 9 7 5 12 15 11 17 3 18 1 
+",+.+<NB>+%" 219 177 2 3 4 
+"<NB>" 707 141 1 6 
+"<MOT>" 849 204 2 6 16 
+"<MOT>" 621 55 2 5 7 
+"<MOT>" 489 797 4 8 10 12 16 
+"<NB>+,+." 118 647 3 9 13 15 
+"\:" 859 574 2 8 11 
+"¾+½+<NB>+\/+_+jour+j+\:+\\+(+)+." 1048 421 2 11 14 
+"deux+par+jour+comprimés+gélule+Voie+ORALE+cpr+cinq+solution+pour+flacon+poudre+solvant+solution+ le+soir+midi+le matin+matin+midi" 523 471 3 1 12 16 
+"p+\:+%+si+un+g" 156 826 1 8 
+"<NB>+(+)+-" 1172 436 2 1 14 
+"deux+comprimés+le+UI+\/+l+\:+<NB>+le+par+4O+U+µg+\/+h+%+ml+\++gr+KCI+cp+par+jour+ unités+une+seringue+La+J1+UI+ : +½+x+3+midi+le matin+matin+midi+¼+le+g+x+<NB>+sachet+x+comprimé+-+,+ sol+ inj+ amp+ cps+cp+ à+ 8+ h+ 00+ 1+ 20+coucher+<NB>+si   " 776 1026 2 15 16 
+"soir+litre+litres+matin+jour+jours+millilitre+L+j+midi+le matin+matin+midi+l+ 00+j+amp+mois+midi+h+douleur+mg" 1194 713 2 1 14 
+"\:+<NB>+.+\/" 979 125 3 17 16 15 
+"<MOT>" 679 281 4 18 19 16 12 
+"<NB>" 809 282 4 19 18 16 12 
+"à+\:+<MOT>" 257 573 2 4 9 
